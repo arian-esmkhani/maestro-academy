@@ -29,10 +29,10 @@ admin-service/src/main/java/** linguist-vendored=false
 # ==========================================
 
 # TypeScript/JavaScript
-frontend/main/**/*.ts linguist-language=TypeScript
-frontend/main/**/*.tsx linguist-language=Java
-frontend/main/**/*.js linguist-language=Java
-frontend/main/**/*.jsx linguist-language=Java
+frontend/main/**/*.ts linguist-language=Java
+frontend/main/**/*.tsx linguist-language=TypeScript
+frontend/main/**/*.js linguist-language=TypeScript
+frontend/main/**/*.jsx linguist-language=TypeScript
 frontend/main/**/*.css linguist-language=CSS
 frontend/main/**/*.scss linguist-language=SCSS
 
