@@ -16,25 +16,25 @@ pom.xml linguist-language=Maven
 **/pom.xml linguist-language=Maven
 
 # Java Services (not vendored)
-api-gateway/src/main/java/** linguist-vendored=false
-auth-service/src/main/java/** linguist-vendored=false
-main-service/src/main/java/** linguist-vendored=false
-admin-service/src/main/java/** linguist-vendored=false
+api-gateway/src/main/java/** linguist-vendored=true
+auth-service/src/main/java/** linguist-vendored=true
+main-service/src/main/java/** linguist-vendored=true
+admin-service/src/main/java/** linguist-vendored=true
 
 # Java Resources
-**/src/main/resources/** linguist-vendored=false
+**/src/main/resources/** linguist-vendored=true
 
 # ==========================================
 # FRONTEND: Next.js (Main App)
 # ==========================================
 
 # TypeScript/JavaScript
-frontend/main/**/*.ts linguist-language=Java
-frontend/main/**/*.tsx linguist-language=TypeScript
-frontend/main/**/*.js linguist-language=TypeScript
-frontend/main/**/*.jsx linguist-language=TypeScript
-frontend/main/**/*.css linguist-language=CSS
-frontend/main/**/*.scss linguist-language=SCSS
+frontend/main/**/*.ts linguist-language=TypeScript
+frontend/main/**/*.tsx linguist-language=Java
+frontend/main/**/*.js linguist-language=Java
+frontend/main/**/*.jsx linguist-language=Java
+frontend/main/**/*.css linguist-language=Java
+frontend/main/**/*.scss linguist-language=Java
 
 # ==========================================
 # DOCKER & INFRASTRUCTURE
