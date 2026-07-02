@@ -1,0 +1,53 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "heroImage",
+      "description": "A vibrant music school interior",
+      "imageUrl": "https://picsum.photos/seed/hero/1200/800",
+      "imageHint": "music class"
+    },
+    { "id": "instructor1", "description": "Violin instructor", "imageUrl": "https://picsum.photos/seed/inst1/200/200", "imageHint": "musician portrait" },
+    { "id": "instructor2", "description": "Piano instructor", "imageUrl": "https://picsum.photos/seed/inst2/200/200", "imageHint": "pianist portrait" },
+    { "id": "instructor3", "description": "Vocal instructor", "imageUrl": "https://picsum.photos/seed/inst3/200/200", "imageHint": "singer portrait" },
+    { "id": "instructor4", "description": "Guitar instructor", "imageUrl": "https://picsum.photos/seed/inst4/200/200", "imageHint": "guitarist portrait" },
+    { "id": "instructor5", "description": "Cello instructor", "imageUrl": "https://picsum.photos/seed/inst5/200/200", "imageHint": "cellist portrait" },
+    { "id": "categoryStrings", "description": "String instruments", "imageUrl": "https://picsum.photos/seed/cat1/400/400", "imageHint": "violin cello" },
+    { "id": "categoryPiano", "description": "Piano and keyboards", "imageUrl": "https://picsum.photos/seed/cat2/400/400", "imageHint": "piano keys" },
+    { "id": "categoryGuitar", "description": "Guitars", "imageUrl": "https://picsum.photos/seed/cat3/400/400", "imageHint": "acoustic guitar" },
+    { "id": "categoryPercussion", "description": "Percussion instruments", "imageUrl": "https://picsum.photos/seed/cat4/400/400", "imageHint": "drum kit" },
+    { "id": "categoryWoodwind", "description": "Woodwind instruments", "imageUrl": "https://picsum.photos/seed/cat5/400/400", "imageHint": "flute clarinet" },
+    { "id": "categoryBrass", "description": "Brass instruments", "imageUrl": "https://picsum.photos/seed/cat6/400/400", "imageHint": "trumpet trombone" },
+    { "id": "categoryVocals", "description": "Vocal training", "imageUrl": "https://picsum.photos/seed/cat7/400/400", "imageHint": "microphone singing" },
+    { "id": "saleViolin", "description": "A violin for sale", "imageUrl": "https://picsum.photos/seed/sale1/300/400", "imageHint": "violin classic" },
+    { "id": "salePiano", "description": "A piano for sale", "imageUrl": "https://picsum.photos/seed/sale2/300/400", "imageHint": "piano upright" },
+    { "id": "saleGuitar", "description": "A guitar for sale", "imageUrl": "https://picsum.photos/seed/sale3/300/400", "imageHint": "electric guitar" },
+    { "id": "saleDrums", "description": "A drum kit for sale", "imageUrl": "https://picsum.photos/seed/sale4/300/400", "imageHint": "drum set" },
+    { "id": "saleAcoustic", "description": "An acoustic guitar for sale", "imageUrl": "https://picsum.photos/seed/sale5/300/400", "imageHint": "guitar acoustic" },
+    { "id": "saleGuitar2", "description": "A Gibson Les Paul guitar", "imageUrl": "https://picsum.photos/seed/sale11/300/400", "imageHint": "electric guitar body" },
+    { "id": "saleCello", "description": "A beautiful cello", "imageUrl": "https://picsum.photos/seed/sale12/300/400", "imageHint": "cello detail" },
+    { "id": "saleFlute", "description": "A silver flute", "imageUrl": "https://picsum.photos/seed/sale13/300/400", "imageHint": "flute silver" },
+    { "id": "saleTrumpet", "description": "A shiny trumpet", "imageUrl": "https://picsum.photos/seed/sale14/300/400", "imageHint": "trumpet shiny" },
+    { "id": "bookTheory", "description": "A book about music theory", "imageUrl": "https://picsum.photos/seed/book1/300/400", "imageHint": "book music" },
+    { "id": "bookGuitar", "description": "A book about playing guitar", "imageUrl": "https://picsum.photos/seed/book2/300/400", "imageHint": "book cover" },
+    { "id": "bookPiano", "description": "A book about playing piano", "imageUrl": "https://picsum.photos/seed/book3/300/400", "imageHint": "book open" },
+    { "id": "bookVocal", "description": "A book about singing", "imageUrl": "https://picsum.photos/seed/book4/300/400", "imageHint": "book texture" },
+    { "id": "bookVocal2", "description": "A book about advanced vocal techniques", "imageUrl": "https://picsum.photos/seed/book15/300/400", "imageHint": "book spine" },
+    { "id": "bookRhythm", "description": "A book about rhythm", "imageUrl": "https://picsum.photos/seed/book5/300/400", "imageHint": "book page" },
+    { "id": "testimonial1", "description": "A happy student", "imageUrl": "https://picsum.photos/seed/test1/100/100", "imageHint": "person smiling" },
+    { "id": "testimonial2", "description": "A happy student", "imageUrl": "https://picsum.photos/seed/test2/100/100", "imageHint": "happy person" },
+    { "id": "testimonial3", "description": "A happy student", "imageUrl": "https://picsum.photos/seed/test3/100/100", "imageHint": "woman smiling" },
+    { "id": "testimonial4", "description": "A happy student", "imageUrl": "https://picsum.photos/seed/test4/100/100", "imageHint": "man portrait" },
+    { "id": "courseViolinBeginner", "description": "A person playing violin", "imageUrl": "https://picsum.photos/seed/c-v-b/600/400", "imageHint": "violin hands" },
+    { "id": "courseViolinIntermediate", "description": "Sheet music for violin", "imageUrl": "https://picsum.photos/seed/c-v-i/600/400", "imageHint": "sheet music" },
+    { "id": "coursePianoBeginner", "description": "Piano keys close-up", "imageUrl": "https://picsum.photos/seed/c-p-b/600/400", "imageHint": "piano keys" },
+    { "id": "coursePianoJazz", "description": "A person playing jazz piano in a moody setting", "imageUrl": "https://picsum.photos/seed/c-p-j/600/400", "imageHint": "jazz piano" },
+    { "id": "courseVocal101", "description": "A vintage microphone", "imageUrl": "https://picsum.photos/seed/c-v-101/600/400", "imageHint": "vintage microphone" },
+    { "id": "courseGuitarAcoustic", "description": "An acoustic guitar leaning against a wall", "imageUrl": "https://picsum.photos/seed/c-g-a/600/400", "imageHint": "acoustic guitar" },
+    { "id": "courseGuitarRock", "description": "An electric guitar with stage lights", "imageUrl": "https://picsum.photos/seed/c-g-r/600/400", "imageHint": "electric guitar" },
+    { "id": "courseCello", "description": "A close-up of a cello", "imageUrl": "https://picsum.photos/seed/c-c/600/400", "imageHint": "cello instrument" },
+    { "id": "campaignCard", "description": "Musical instruments in a warm light", "imageUrl": "https://picsum.photos/seed/campaign/1200/400", "imageHint": "musical instruments" }
+  ]
+}
+
+    
