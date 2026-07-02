@@ -30,11 +30,11 @@ admin-service/src/main/java/** linguist-vendored=true
 
 # TypeScript/JavaScript
 frontend/main/**/*.ts linguist-language=TypeScript
-frontend/main/**/*.tsx linguist-language=Java
-frontend/main/**/*.js linguist-language=Java
-frontend/main/**/*.jsx linguist-language=Java
-frontend/main/**/*.css linguist-language=Java
-frontend/main/**/*.scss linguist-language=Java
+frontend/main/**/*.tsx linguist-language=TypeScript
+frontend/main/**/*.js linguist-language=JavaScript
+frontend/main/**/*.jsx linguist-language=JavaScript
+frontend/main/**/*.css linguist-language=CSS
+frontend/main/**/*.scss linguist-language=SCSS
 
 # ==========================================
 # DOCKER & INFRASTRUCTURE
